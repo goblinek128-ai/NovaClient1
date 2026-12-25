@@ -24,7 +24,14 @@ jobs:
         shell: bash
         run: |
           set -e
-          cat NOVA-CLIENT.part00 NOVA-CLIENT.part01 NOVA-CLIENT.part02 NOVA-CLIENT.part03 NOVA-CLIENT.part04 NOVA-CLIENT.part05 NOVA-CLIENT.part06 NOVA-CLIENT.part07 > source.zip
+          cat NOVA-CLIENT.part00
+          NOVA-CLIENT.part01 
+          NOVA-CLIENT.part02 
+          NOVA-CLIENT.part03 
+          NOVA-CLIENT.part04 
+          NOVA-CLIENT.part05 
+          NOVA-CLIENT.part06  
+          NOVA-CLIENT.part07 > source.zip
             > source.zip
 
           unzip -t source.zip
